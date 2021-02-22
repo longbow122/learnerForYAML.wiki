@@ -1,2 +1,2 @@
 **Get started with YAML:**
-* Sections and Keys 
+* [A brief explanation of YAML](https://github.com/longbow122/learnerForYAML/wiki/A-brief-explanation-of-YAML)
