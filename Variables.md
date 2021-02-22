@@ -6,6 +6,7 @@ If you're running a Minecraft server, you **should** know what a variable is. If
 
     b: "Hello there!" 
     # b is also a variable as it is holding a value. The variable type here is a String, which is what is normally used for letters, characters and text in general.
+
     c: true
     # c is also a variable as it is holding a value. The variable type here is a Boolean, which is a true or a false statement. An easier way of thinking of this would be a "yes" or a "no".
 
@@ -18,8 +19,8 @@ Both A and B are variables, as they both hold a value. If you've configured a pl
 
 ## Variable Types
 As said before, variables come as different types, each type can be used for a different purpose, but they'll all work together in the end, in order to give you the desired result. It could be very useful for you to learn up on these the best you can, as each variable type will come in handy somewhere down the line. You've probably used them before! Take a look at some of the more commonly used YAML variables here:
-* **String:** You've seen this one before! It's normally used in text.
-* **Number:** You've also seen this one before! These would be used to define any number you wanted. In Java, these would be split up into multiple variables, but you don't need to know that. 
+* **String:** It's normally used in text. Letters, numbers, sentences, words, paragraphs, you name it. If it's got to do with text, it would be a form of String.
+* **Number:** These would be used to define any number you wanted. In Java, these would be split up into multiple variables, but you don't need to know that. 
 * **StringList:** This would be the same as a String, but in a list format. There are many uses for this, but the most common is where you would use it to customise your /help command. 
 * **Boolean:** Probably one of the simplest variables to use. It's simply a "true" or a "false"! Think of it like a "yes" or a "no". Used for virtually anything. You probably used it when ordering food at a restaurant! Booleans are used everyday, everywhere.
 
