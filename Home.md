@@ -7,5 +7,17 @@ Feel free to have a try at them!
 If you feel that this wiki page or the Learner.yml file did not help you, or you have a suggested addition to this wiki and the file, please contact me at my support discord: https://discord.gg/bTfSaKn
 I'll be happy to help you as much as I can there!
 
+## Prerequisites
+When reading this wiki, it will be assumed that you have the following:
+* Basic understanding of computer science and programming (At a 7th grade, or year 7 level)
+* A Minecraft Server (You should be working for one or own one, this YAML guide will be as universal as possible, but most things will be Spigot relevant).
+* A text editor (Preferably something that has YAML capability)
+
+This guide uses language that may not be understood by everybody. That is why it is assumed you have at least a semi-basic understanding of programming and computer science, if not, that's okay! Contact me (the original author of this wiki page) at my discord server or personally in my DMs. I'll help as best I can. 
+
+It is also assumed you own or work for a Minecraft server, since this was made specifically with Minecraft server administrators in mind. If not, that's okay! You should understand this YAML guide just fine.
+
+If you don't have a text editor that doesn't have YAML capability, my personal recommendation is [Notepad++.](https://notepad-plus-plus.org/downloads/) It has auto-complete, easy automatic indenting, and great find functions! For most configurators and most plugins, this will be all you need. If you want something with a little more _pizzaz_, [Visual Studio Code](https://code.visualstudio.com/) is a very powerful program and will do everything Notepad++ can and more. Some plugins have also made add-ons for Visual Studio Code, which will help you configure those plugins. 
+
 ## Contributors:
 * SaltyAimBOtter
