@@ -3,9 +3,11 @@ Use the sidebar to find a specific topic to read up on, or simply get started by
 Each page will have a small "practise" challenge which will make use of each lesson you were taught on that page! 
 Feel free to have a try at them!
 
-## Discord Help
+## Help
 If you feel that this wiki page or the Learner.yml file did not help you, or you have a suggested addition to this wiki and the file, please contact me at my support discord: https://discord.gg/bTfSaKn
 I'll be happy to help you as much as I can there!
+
+You can also create a [Github issue](https://github.com/longbow122/learnerForYAML/issues), and I will check over all issues on my GitHub daily.
 
 ## Prerequisites
 When reading this wiki, it will be assumed that you have the following:
