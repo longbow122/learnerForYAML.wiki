@@ -58,4 +58,4 @@ Something nice and simple now, aren't you lucky! You should know, that a boolean
 Declaring any boolean you want (there are only two types of boolean: true, and false!) is easy as that! The simplest declaration for the simplest variable type. Nice and easy!
 
 ### String Lists
-Buckle up! This one is a little harder! 
+Buckle up! This one is a little harder! With String lists, while declaring them is definitely very similar to Strings, you'll have to consider that this is still a List. As such, you need to declare it as a list, of Strings. That's what we're going to do here. Take a look at the example down below. Can you see what I've done?
