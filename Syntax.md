@@ -59,3 +59,12 @@ Declaring any boolean you want (there are only two types of boolean: true, and f
 
 ### String Lists
 Buckle up! This one is a little harder! With String lists, while declaring them is definitely very similar to Strings, you'll have to consider that this is still a List. As such, you need to declare it as a list, of Strings. That's what we're going to do here. Take a look at the example down below. Can you see what I've done?
+
+    stringList: #The start of the stringList. This is still a key! The value it holds is the list below.
+      - '1' #This is called an "element" of a list.
+      - 'A' #You can see that when declaring a StringList item, you need to two-tap indent.
+      - 'B' #Once you've two-tapped, you need to declare that this is part of the list. You'd do this by adding a hyphen.
+      - 'C' #Once you've added the hyphen, you'll just declare the String like normal. Not so bad, right?
+      - 'D' #You can add as many elements to a StringList as you like! 
+      - 'E'
+Not so scary now, huh? As long as you remember to indent, and hyphenate. After all of that, you just need to declare a String like normal. Not so bad.   
