@@ -27,16 +27,35 @@ As you can see, each has its differences, and both can be used in different ways
 
     a: 'Hello! This seems to only have ''one'' way to escape characters.'
     b: "Hello! This seems to have many patterns you can use. Even \u263a faces!"
-"\u263a" is actually a smiley face! Double quoted string can be useful in this way, as they can make use of these patterns. For a more Minecraft-specific use-case, this isn't really needed, the extent of what you'd need would be the single quoted method of declaring Strings. However, there is one thing you simply _must_ watch out for when using single-quoted String declarations.
+"\u263a" is actually a smiley face! A double-quoted string can be useful in this way, as they can make use of these patterns. For a more Minecraft-specific use-case, this isn't really needed, the extent of what you'd need would be the single-quoted method of declaring Strings. However, there is one thing you simply _must_ watch out for when using single-quoted String declarations.
 
-    a: 'Good day to you sir! Wasn't it not last Tuesday when I saw you?' #While grammatically correct, YAML will not like this at all! You won't see most of this this string printed.
+    a: 'Good day to you sir! Wasn't it last Tuesday when I saw you?' #While grammatically correct, YAML will not like this at all! You won't see most of this string printed.
     b: 'Good day to you sir! Wasn''t it not last Tuesday when I saw you?' #This will print the entire string, and will work without issues!
 Strange, isn't it? When using single-quoted string declarations, the character you use is actually an apostrophe. So, when using apostrophes as a part of your string, YAML may think it's the end of your string unless you SHOW YAML that the character there is actually an apostrophe. There's no way to do this other than getting around it, and that's what we call escaping. 
 
-Escaping a character, essentially means to get around something by using something else. In the case of YAML apostrophes, you'll need to use two apostrophes to have an apostrophe in your sentence. Sound confusing? Take a look below for an example:
+Escaping a character essentially means to get around something by using something else. In the case of YAML apostrophes, you'll need to use two apostrophes to have an apostrophe in your sentence. Sound confusing? Take a look below for an example:
 
     a: 'I''ve escaped an apostrophe!'
 This will print **I've escaped an apostrophe!** when returning that value as a String. See how that works? Now take a look at what happens if you use one apostrophe instead of two to declare your String. 
 
     a: 'I've escaped an apostrophe!'
 This will either print **I** when returning that value as a String, or give you an error since you haven't escaped the character, and so, everything after the "I" will not be part of a string, and YAML will trip up. Either way, this is not the result you wanted. This is why it's important to remember to use **''** when declaring an apostrophe inside a single-quoted string in YAML.
+
+### Numbers
+Phew! Thank god that's over. Now then, onto something a little simpler. Declaring any number is much simpler with YAML. No formatting required! Take a look at the example below:
+
+    section:
+      a: 58 #Two-tapped in, as it is a part of this section! 
+    newKey: 22.6 #No formatting for any of these numbers, YAML doesn't need them!
+    anotherNewKey: 4545121212154546789 #Any number, any format, it'll all be detected!
+Declaring any number is much simpler with YAML, as you can see above. As long as your keys are indented correctly, you won't have any trouble declaring a number as a value with YAML.
+
+### Booleans
+Something nice and simple now, aren't you lucky! You should know, that a boolean is a "true" or a "false". Or, a "yes" or a "no". This is the simplest variable type you can use, and its flexibility is infinite. Declaring it in YAML is as easy as it is to use. Just like numbers, no formatting required! Take a look at the example below:
+
+    boolean1: true #No formatting for any boolean, YAML doesn't need them!
+    boolean2: false #No matter the boolean, it'll get detected!
+Declaring any boolean you want (there are only two types of boolean: true, and false!) is easy as that! The simplest declaration for the simplest variable type. Nice and easy!
+
+### String Lists
+Buckle up! This one is a little harder! 
