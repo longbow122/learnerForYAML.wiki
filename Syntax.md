@@ -2,7 +2,7 @@
 Like any programming language, everything has a specific syntax, or rules you need to follow when working with YAML. This page will (hopefully) teach you all about the syntax you need to know to be able to use good YAML practice like it's second nature.
 Firstly, we'll be starting off with a few basic rules for working with YAML. After that, we'll be moving onto variable syntax, so that you can properly declare your variables.
 
-### Indentation
+## Indentation
 Like most, if not all programming languages, indentation is very important. When copying and pasting, this is something most people will also overlook, so it's always best you manually type everything or just ensure you check your entire file over once you finish the file.
 When indenting, I like to follow something called the "two-tap" rule. It goes like this: "The deeper you go into a section, indent by two". Since YAML doesn't like the TAB key, you'll have to use the spacebar key for your indentation. This might sound annoying, but it won't be so bad, as long as you remember that **YAML sections and keys should always be indented by a multiple of two.** This sounds confusing at first, but, hopefully with a visual example, it won't be so bad. Take a look:
     
@@ -15,5 +15,28 @@ When indenting, I like to follow something called the "two-tap" rule. It goes li
 
 In this code, do you see where I've needed to use certain sections keys, I've indented those keys into the section it's in? I've also made a section inside a section for you to look at, to show you how the "two-tap" rule would properly apply. Indentation like this is very important in YAML. It can make or break your configurations and can be very hard to find in larger, chunkier files.
 
-### Variable Syntax
+## Variable Syntax
 Variable what now? That's right, variables also have syntax. As you've seen in previous lessons, keys, or more specifically, their values, have certain syntax, or rules you need to follow when declaring them. In case you didn't know, declaring a variable essentially means you're telling YAML that your value is a variable of a certain type, this is important to learn, as you don't want to confuse a String for an Integer. That, in theory, would cause an error. Since there are different variable types, and each one has a different syntax, I'll be separating each one into a separate explanation.
+
+### Strings
+There are two different ways you can declare Strings, which you'll need to know when working with Minecraft plugins. The single quote and the double quote method. We'll be going over both of these methods in this wiki, as they're likely the extend of what you need to use when configuring a Minecraft plugin. Take a look down below:
+
+    a: 'Hello! This''l look fancy!' #This is the single quote method
+    b: "Hello! This'll look fancy!" #This is the double quote method
+As you can see, each has its differences, and both can be used in different ways. This is just a basic example of their differences, take a look down below for a more complicated example:
+
+    a: 'Hello! This seems to only have ''one'' way to escape characters.'
+    b: "Hello! This seems to have many patterns you can use. Even \u263a faces!"
+"\u263a" is actually a smiley face! Double quoted string can be useful in this way, as they can make use of these patterns. For a more Minecraft-specific use-case, this isn't really needed, the extent of what you'd need would be the single quoted method of declaring Strings. However, there is one thing you simply _must_ watch out for when using single-quoted String declarations.
+
+    a: 'Good day to you sir! Wasn't it not last Tuesday when I saw you?' #While grammatically correct, YAML will not like this at all! You won't see most of this this string printed.
+    b: 'Good day to you sir! Wasn''t it not last Tuesday when I saw you?' #This will print the entire string, and will work without issues!
+Strange, isn't it? When using single-quoted string declarations, the character you use is actually an apostrophe. So, when using apostrophes as a part of your string, YAML may think it's the end of your string unless you SHOW YAML that the character there is actually an apostrophe. There's no way to do this other than getting around it, and that's what we call escaping. 
+
+Escaping a character, essentially means to get around something by using something else. In the case of YAML apostrophes, you'll need to use two apostrophes to have an apostrophe in your sentence. Sound confusing? Take a look below for an example:
+
+    a: 'I''ve escaped an apostrophe!'
+This will print **I've escaped an apostrophe!** when returning that value as a String. See how that works? Now take a look at what happens if you use one apostrophe instead of two to declare your String. 
+
+    a: 'I've escaped an apostrophe!'
+This will either print **I** when returning that value as a String, or give you an error since you haven't escaped the character, and so, everything after the "I" will not be part of a string, and YAML will trip up. Either way, this is not the result you wanted. This is why it's important to remember to use **''** when declaring an apostrophe inside a single-quoted string in YAML.
