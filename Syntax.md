@@ -67,4 +67,20 @@ Buckle up! This one is a little harder! With String lists, while declaring them 
       - 'C' #Once you've added the hyphen, you'll just declare the String like normal. Not so bad, right?
       - 'D' #You can add as many elements to a StringList as you like! 
       - 'E'
-Not so scary now, huh? As long as you remember to indent, and hyphenate. After all of that, you just need to declare a String like normal. Not so bad.   
+Not so scary now, huh? As long as you remember to indent, and hyphenate. After all of that, you just need to declare a String like normal. Not so bad.
+
+### Well, this is new.
+Want to test what you've just learned? Take a look at the challenge below:
+
+Below this paragraph, I have written out a (fake) configuration file. Can you identify which variable is which from the name of the key and if it's declared incorrectly, can you fix it? (To make things more fun, there are even a few indentation errors in this file).
+
+    moneysection:
+      moneyonJoin: '1200' #The amount to give as a number
+      Should money be given when they join the server?
+      shouldGiveMoneyOnJoin:
+       - 'true'
+      # This will print out a message when the player joins
+      messageWhenGiven: 'Congratulations! You've won 1200 dollars!
+      soundsToPlay: #This will play sounds when the player joins
+          - 'ENTITY_BLOCK_NOISE
+          - 'SCREAM'
