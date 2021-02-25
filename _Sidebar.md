@@ -3,5 +3,6 @@
 * [Variables](https://github.com/longbow122/learnerForYAML/wiki/Variables)
 * [Sections and Keys](https://github.com/longbow122/learnerForYAML/wiki/Sections-and-Keys)
 * [Syntax](https://github.com/longbow122/learnerForYAML/wiki/Syntax)
+* [Comments](https://github.com/longbow122/learnerForYAML/wiki/Comments)
 
 **Minecraft Servers:**
