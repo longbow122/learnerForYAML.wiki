@@ -1,7 +1,8 @@
 # Welcome to the LearnerForYAML Wiki!
 Use the sidebar to find a specific topic to read up on, or simply get started by reading through each page!
-Each page will have a small "practise" challenge which will make use of each lesson you were taught on that page! 
+Most pages will have a small "practise" challenge which will make use of each lesson you were taught on that page! 
 Feel free to have a try at them!
+If you don't feel like reading through the wiki, feel free to download the [original learnerForYAML file.](https://github.com/longbow122/learnerForYAML/blob/main/Learner.yml) This file is a more condensed and less detailed version of the learnerForYAML wiki page.
 
 ## Help
 If you feel that this wiki page or the Learner.yml file did not help you, or you have a suggested addition to this wiki and the file, please contact me at my support discord: https://discord.gg/bTfSaKn
