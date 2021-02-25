@@ -6,3 +6,4 @@
 * [Comments](https://github.com/longbow122/learnerForYAML/wiki/Comments)
 
 **Minecraft Servers:**
+* [Minecraft-specific YAML Examples](https://github.com/longbow122/learnerForYAML/wiki/Examples)
