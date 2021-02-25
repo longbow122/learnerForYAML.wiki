@@ -58,9 +58,9 @@ Something nice and simple now, aren't you lucky! You should know, that a boolean
 Declaring any boolean you want (there are only two types of boolean: true, and false!) is easy as that! The simplest declaration for the simplest variable type. Nice and easy!
 
 ### String Lists
-Buckle up! This one is a little harder! With String lists, while declaring them is definitely very similar to Strings, you'll have to consider that this is still a List. As such, you need to declare it as a list, of Strings. That's what we're going to do here. Take a look at the example down below. Can you see what I've done?
+Buckle up! This one is a little harder! With String lists, while declaring them is definitely very similar to Strings, you'll have to consider that this is still a List. As such, you need to declare it as a list, of Strings. Firstly, you'd declare something as an element (a part of the list) by indenting and hyphenating. Indentation will follow the same two-tap rule you've been following this entire time, so there's nothing to remember there. Once you've indented, all you need to do is add a hyphen, and declare your String like normal. That's what we're going to do here. Take a look at the example down below. Can you see what I've done?
 
-    stringList: #The start of the stringList. This is still a key! The value it holds is the list below.
+    stringList: #The start of the stringList. This is still a key! Don't confuse this for a section. The value it holds is the list below.
       - '1' #This is called an "element" of a list.
       - 'A' #You can see that when declaring a StringList item, you need to two-tap indent.
       - 'B' #Once you've two-tapped, you need to declare that this is part of the list. You'd do this by adding a hyphen.
