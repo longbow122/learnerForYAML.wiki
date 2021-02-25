@@ -69,7 +69,7 @@ Buckle up! This one is a little harder! With String lists, while declaring them 
       - 'E'
 Not so scary now, huh? As long as you remember to indent, and hyphenate. After all of that, you just need to declare a String like normal. Not so bad.
 
-### Well, this is new.
+## Well, this is new.
 Want to test what you've just learned? Take a look at the challenge below:
 
 Below this paragraph, I have written out a (fake) configuration file. Can you identify which variable is which from the name of the key and if it's declared incorrectly, can you fix it? (To make things more fun, there are even a few indentation errors in this file).
