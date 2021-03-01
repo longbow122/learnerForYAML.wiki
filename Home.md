@@ -30,7 +30,7 @@ A special thanks goes out to everyone who helped contribute to this wiki! This w
 
 **Contributors:**
 * SaltyAimBOtter (Gave suggestions for certain pages)
-* H1DD3NxN1NJA (Configuration file is featured in wiki)
+* [H1DD3NxN1NJA](https://www.spigotmc.org/members/h1dd3nxn1nja.33224/) (Configuration file is featured in wiki)
 * BadBones69 (Configuration file is featured in wiki)
 
 _Please DO NOT contact contributors with the intent of receiving support or help with your configuration files or this guide. They have nothing to do with it. If you require support, take a read of [this section.](https://github.com/longbow122/learnerForYAML/wiki#help)_
