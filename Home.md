@@ -29,8 +29,8 @@ This wiki is always looking to expand! Do you have a suggestion or improvement y
 A special thanks goes out to everyone who helped contribute to this wiki! This wiki was originally written by longbow122, but the people below have helped the development of this wiki significantly! Thanks so much!
 
 **Contributors:**
-* SaltyAimBOtter
-* H1DD3NxN1NJA
-* BadBones69
+* SaltyAimBOtter (Gave suggestions for certain pages)
+* H1DD3NxN1NJA (Configuration file is featured in wiki)
+* BadBones69 (Configuration file is featured in wiki)
 
-_Please DO NOT contact contributors with the intent of recieving support or help with your configuration files or this guide. They have nothing to do with it. If you require support, take a read of [this section.](https://github.com/longbow122/learnerForYAML/wiki#help)_
+_Please DO NOT contact contributors with the intent of receiving support or help with your configuration files or this guide. They have nothing to do with it. If you require support, take a read of [this section.](https://github.com/longbow122/learnerForYAML/wiki#help)_
