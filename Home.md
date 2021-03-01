@@ -31,3 +31,4 @@ A special thanks goes out to everyone who helped contribute to this wiki! This w
 **Contributors:**
 * SaltyAimBOtter
 * H1DD3NxN1NJA
+* BadBones69
