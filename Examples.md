@@ -1,6 +1,6 @@
 _This page is currently a stub. I would like to add more to this page, but I'm not sure what else to add! If you have any ideas, please [contact me.](https://github.com/longbow122/learnerForYAML/wiki#suggestions-and-improvements)_
 
-# Minecraft-specific examples
+# Minecraft-specific Examples
 So, after all that reading, it's time you finally saw how this can be applied to your server. Why through configuration files of course! Hasn't this been what this wiki page is all about?
 
 
