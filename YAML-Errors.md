@@ -1,3 +1,5 @@
+_This article is currently missing a challenge. If you have any good ideas for a challenge that would suit this page well, please, [contact me.](https://github.com/longbow122/learnerForYAML/wiki#suggestions-and-improvements)_
+
 # Errors. Too erroneous for my liking.
 Errors! Disgusting little beasts, but helpful. Sometimes. Hopefully, you'll never need to read this page, as you should know enough to write perfect YAML with ease! But, this information, as always, is good to know for that "just in case" scenario. To help you learn all about YAML errors, we're going to be using a useful tool. I recommend you have this [YAML validator](http://yaml-online-parser.appspot.com/) open as we go along this lesson. Don't worry, it's completely safe. 
 
