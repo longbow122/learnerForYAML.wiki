@@ -32,4 +32,5 @@ A special thanks goes out to everyone who helped contribute to this wiki! This w
 * SaltyAimBOtter
 * H1DD3NxN1NJA
 * BadBones69
+
 _Please DO NOT contact contributors with the intent of recieving support or help with your configuration files or this guide. They have nothing to do with it. If you require support, take a read of [this section.](https://github.com/longbow122/learnerForYAML/wiki#help)_
