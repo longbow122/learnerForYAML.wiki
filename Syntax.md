@@ -19,7 +19,7 @@ In this code, do you see where I've needed to use certain sections keys, I've in
 Variable what now? That's right, variables also have syntax. As you've seen in previous lessons, keys, or more specifically, their values, have certain syntax, or rules you need to follow when declaring them. In case you didn't know, declaring a variable essentially means you're telling YAML that your value is a variable of a certain type, this is important to learn, as you don't want to confuse a String for an Integer. That, in theory, would cause an error. Since there are different variable types, and each one has a different syntax, I'll be separating each one into a separate explanation.
 
 ### Strings
-There are two different ways you can declare Strings, which you'll need to know when working with Minecraft plugins. The single quote and the double quote method. We'll be going over both of these methods in this wiki, as they're likely the extend of what you need to use when configuring a Minecraft plugin. Take a look down below:
+There are two different ways you can declare Strings, which you'll need to know when working with Minecraft plugins. The single quote and the double quote method. We'll be going over both of these methods in this wiki, as they're likely the extent of what you need to use when configuring a Minecraft plugin. Take a look down below:
 
     a: 'Hello! This''l look fancy!' #This is the single quote method
     b: "Hello! This'll look fancy!" #This is the double quote method
@@ -68,6 +68,11 @@ Buckle up! This one is a little harder! With String lists, while declaring them 
       - 'D' #You can add as many elements to a StringList as you like! 
       - 'E'
 Not so scary now, huh? As long as you remember to indent, and hyphenate. After all of that, you just need to declare a String like normal. Not so bad.
+
+If you really want to, you can also use a single-lined list. However, this isn't recommended, but has been seen on the rare chance in use by developers for configuration files. These are much simpler than multi-lined lists, as you will soon see.
+
+    list: ['Hello', 'Hi', 'What's your name?']
+See what I've done here? I've listed some single-quoted Strings using commas, and after that, I've simply encased the entire list in a square bracket. This is how you'd declare and use a single-lined StringList. 
 
 ## Well, this is new.
 Want to test what you've just learned? Take a look at the challenge below:
